@@ -1,0 +1,772 @@
+{
+  "passageNumber": 24,
+  "title": "A Short Holiday in Shanghai",
+  "units": [
+    "第一单元 开始",
+    "第二单元 发展",
+    "第三单元 结尾"
+  ],
+  "pages": [
+    {
+      "image": "assets/images/00.png",
+      "en": "A Short Holiday in Shanghai",
+      "cn": "第 24 篇",
+      "unit": 1
+    },
+    {
+      "image": "assets/images/01.png",
+      "en": "Dear Li Fei,",
+      "cn": "亲爱的李飞：",
+      "unit": 1
+    },
+    {
+      "image": "assets/images/02.png",
+      "en": "How are you?",
+      "cn": "你好吗？",
+      "unit": 1
+    },
+    {
+      "image": "assets/images/03.png",
+      "en": "I'm writing to tell you about my short holiday next week.",
+      "cn": "我写信告诉你我下周短假期的安排。",
+      "unit": 1
+    },
+    {
+      "image": "assets/images/04.png",
+      "en": "I have decided to visit Shanghai for a third time.",
+      "cn": "我已经决定第三次去上海游玩。",
+      "unit": 1
+    },
+    {
+      "image": "assets/images/05.png",
+      "en": "I have booked a room in the Peace Hotel.",
+      "cn": "我已经在和平饭店订了一个房间。",
+      "unit": 1
+    },
+    {
+      "image": "assets/images/06.png",
+      "en": "I've heard it is on the Bund and has a good view of the famous Huangpu River.",
+      "cn": "我听说它在外滩，并且能很好地看到著名的黄浦江。",
+      "unit": 2
+    },
+    {
+      "image": "assets/images/07.png",
+      "en": "I will arrive in Shanghai by train on the night of December 28 and leave early on December 30.",
+      "cn": "我将在 12 月 28 日晚上乘火车到达上海，并在 12 月 30 日一早离开。",
+      "unit": 2
+    },
+    {
+      "image": "assets/images/08.png",
+      "en": "I would like to visit some of the most famous places, such as Nanjing Road, Yu Garden and City God Temple.",
+      "cn": "我想参观一些最著名的地方，比如南京路、豫园和城隍庙。",
+      "unit": 2
+    },
+    {
+      "image": "assets/images/09.png",
+      "en": "Maybe I'll have a taste of Plain Noodles.",
+      "cn": "也许我会尝一尝阳春面。",
+      "unit": 2
+    },
+    {
+      "image": "assets/images/10.png",
+      "en": "Could you give me some advice for visiting Shanghai?",
+      "cn": "你能给我一些游览上海的建议吗？",
+      "unit": 2
+    },
+    {
+      "image": "assets/images/11.png",
+      "en": "I will have only one day to look around Shanghai.",
+      "cn": "我只有一天时间在上海四处看看。",
+      "unit": 3
+    },
+    {
+      "image": "assets/images/12.png",
+      "en": "I would be pleased if you could make a trip plan for me.",
+      "cn": "如果你能为我制定一个旅行计划，我会很高兴。",
+      "unit": 3
+    },
+    {
+      "image": "assets/images/13.png",
+      "en": "Please say hello to Lu Mei.",
+      "cn": "请代我向陆梅问好。",
+      "unit": 3
+    },
+    {
+      "image": "assets/images/14.png",
+      "en": "I'm looking forward to your reply.",
+      "cn": "我期待你的回复。",
+      "unit": 3
+    },
+    {
+      "image": "assets/images/15.png",
+      "en": "Sandy",
+      "cn": "Sandy",
+      "unit": 3
+    }
+  ],
+  "dictionary": {
+    "a": {
+      "phonetic": "/ə/",
+      "translation": "一个；一"
+    },
+    "about": {
+      "phonetic": "/əˈbaʊt/",
+      "translation": "关于"
+    },
+    "advice": {
+      "phonetic": "/ədˈvaɪs/",
+      "translation": "建议",
+      "cardId": "core-013"
+    },
+    "and": {
+      "phonetic": "/ænd/",
+      "translation": "和"
+    },
+    "are": {
+      "phonetic": "/ər/",
+      "translation": "是"
+    },
+    "around": {
+      "phonetic": "/əraʊnd/",
+      "translation": "大约"
+    },
+    "arrive": {
+      "phonetic": "/əraɪv/",
+      "translation": "到达"
+    },
+    "as": {
+      "phonetic": "/æz/",
+      "translation": "作为；像"
+    },
+    "be": {
+      "phonetic": "/bi/",
+      "translation": "是"
+    },
+    "booked": {
+      "phonetic": "/bʊkt/",
+      "translation": "已预订"
+    },
+    "bund": {
+      "phonetic": "/bʌnd/",
+      "translation": "外滩",
+      "cardId": "core-007"
+    },
+    "by": {
+      "phonetic": "/baɪ/",
+      "translation": "通过；在旁边"
+    },
+    "city": {
+      "phonetic": "/ˈsɪti/",
+      "translation": "城市"
+    },
+    "could": {
+      "phonetic": "/kʊd/",
+      "translation": "可以"
+    },
+    "day": {
+      "phonetic": "/deɪ/",
+      "translation": "天"
+    },
+    "dear": {
+      "phonetic": "/dɪr/",
+      "translation": "亲爱的"
+    },
+    "december": {
+      "phonetic": "/dɪˈsɛmbər/",
+      "translation": "十二月"
+    },
+    "decide": {
+      "phonetic": "/dɪˈsaɪd/",
+      "translation": "决定",
+      "cardId": "core-003"
+    },
+    "decided": {
+      "phonetic": "/ˌdɪˈsaɪdɪd/",
+      "translation": "决定"
+    },
+    "early": {
+      "phonetic": "/ˈərli/",
+      "translation": "早期的"
+    },
+    "famous": {
+      "phonetic": "/ˈfeɪməs/",
+      "translation": "著名的",
+      "cardId": "core-009"
+    },
+    "fei": {
+      "phonetic": "/fei/",
+      "translation": "飞"
+    },
+    "for": {
+      "phonetic": "/fɔːr/",
+      "translation": "为了；给"
+    },
+    "forward": {
+      "phonetic": "/ˈfɔrwərd/",
+      "translation": "向前"
+    },
+    "garden": {
+      "phonetic": "/ˈgɑrdən/",
+      "translation": "花园"
+    },
+    "give": {
+      "phonetic": "/gɪv/",
+      "translation": "给"
+    },
+    "god": {
+      "phonetic": "/gɑd/",
+      "translation": "上帝"
+    },
+    "good": {
+      "phonetic": "/gʊd/",
+      "translation": "好的"
+    },
+    "has": {
+      "phonetic": "/həz/",
+      "translation": "有"
+    },
+    "have": {
+      "phonetic": "/hæv/",
+      "translation": "有"
+    },
+    "heard": {
+      "phonetic": "/hərd/",
+      "translation": "听到"
+    },
+    "hello": {
+      "phonetic": "/hɛˈloʊ/",
+      "translation": "你好"
+    },
+    "holiday": {
+      "phonetic": "/ˈhɑlɪˌdeɪ/",
+      "translation": "假期"
+    },
+    "hotel": {
+      "phonetic": "/hoʊˈtel/",
+      "translation": "旅馆",
+      "cardId": "core-006"
+    },
+    "how": {
+      "phonetic": "/haʊ/",
+      "translation": "如何"
+    },
+    "huangpu": {
+      "phonetic": "/huangpu/",
+      "translation": "黄埔"
+    },
+    "i": {
+      "phonetic": "/aɪ/",
+      "translation": "我"
+    },
+    "if": {
+      "phonetic": "/ɪf/",
+      "translation": "如果"
+    },
+    "ill": {
+      "phonetic": "/aɪl/",
+      "translation": "我将"
+    },
+    "im": {
+      "phonetic": "/aɪm/",
+      "translation": "我是"
+    },
+    "in": {
+      "phonetic": "/ɪn/",
+      "translation": "在……里"
+    },
+    "is": {
+      "phonetic": "/ɪz/",
+      "translation": "是"
+    },
+    "it": {
+      "phonetic": "/ɪt/",
+      "translation": "它"
+    },
+    "ive": {
+      "phonetic": "/aɪv/",
+      "translation": "我已经"
+    },
+    "leave": {
+      "phonetic": "/liːv/",
+      "translation": "离开",
+      "cardId": "core-011"
+    },
+    "li": {
+      "phonetic": "/li/",
+      "translation": "李"
+    },
+    "like": {
+      "phonetic": "/laɪk/",
+      "translation": "喜欢"
+    },
+    "look": {
+      "phonetic": "/lʊk/",
+      "translation": "看"
+    },
+    "looking": {
+      "phonetic": "/ˈlʊkɪŋ/",
+      "translation": "寻找"
+    },
+    "lu": {
+      "phonetic": "/lu/",
+      "translation": "鲁"
+    },
+    "make": {
+      "phonetic": "/meɪk/",
+      "translation": "制作"
+    },
+    "maybe": {
+      "phonetic": "/ˈmeɪbi/",
+      "translation": "或许"
+    },
+    "me": {
+      "phonetic": "/mi/",
+      "translation": "我"
+    },
+    "mei": {
+      "phonetic": "/meɪ/",
+      "translation": "梅"
+    },
+    "most": {
+      "phonetic": "/moʊst/",
+      "translation": "最多"
+    },
+    "my": {
+      "phonetic": "/maɪ/",
+      "translation": "我的"
+    },
+    "nanjing": {
+      "phonetic": "/ˌnænˈdʒɪŋ/",
+      "translation": "南京"
+    },
+    "next": {
+      "phonetic": "/nɛkst/",
+      "translation": "下一个"
+    },
+    "night": {
+      "phonetic": "/naɪt/",
+      "translation": "夜晚"
+    },
+    "noodle": {
+      "phonetic": "/ˈnuːdl/",
+      "translation": "面条",
+      "cardId": "core-012"
+    },
+    "noodles": {
+      "phonetic": "/ˈnudəlz/",
+      "translation": "面条"
+    },
+    "of": {
+      "phonetic": "/əv/",
+      "translation": "……的"
+    },
+    "on": {
+      "phonetic": "/ɑːn/",
+      "translation": "在……上"
+    },
+    "one": {
+      "phonetic": "/wən/",
+      "translation": "一"
+    },
+    "only": {
+      "phonetic": "/ˈoʊnli/",
+      "translation": "仅有的"
+    },
+    "peace": {
+      "phonetic": "/piːs/",
+      "translation": "和平",
+      "cardId": "core-005"
+    },
+    "places": {
+      "phonetic": "/ˈpleɪsɪz/",
+      "translation": "地方"
+    },
+    "plain": {
+      "phonetic": "/pleɪn/",
+      "translation": "清楚的"
+    },
+    "plan": {
+      "phonetic": "/plæn/",
+      "translation": "计划",
+      "cardId": "core-014"
+    },
+    "please": {
+      "phonetic": "/pliz/",
+      "translation": "请"
+    },
+    "pleased": {
+      "phonetic": "/plizd/",
+      "translation": "高兴"
+    },
+    "reply": {
+      "phonetic": "/rɪˈplaɪ/",
+      "translation": "答复",
+      "cardId": "core-015"
+    },
+    "river": {
+      "phonetic": "/ˈrɪvər/",
+      "translation": "河",
+      "cardId": "core-010"
+    },
+    "road": {
+      "phonetic": "/roʊd/",
+      "translation": "路"
+    },
+    "room": {
+      "phonetic": "/rum/",
+      "translation": "房间"
+    },
+    "sandy": {
+      "phonetic": "/ˈsændi/",
+      "translation": "沙"
+    },
+    "say": {
+      "phonetic": "/seɪ/",
+      "translation": "说"
+    },
+    "shanghai": {
+      "phonetic": "/ˌʃæŋˈhaɪ/",
+      "translation": "上海"
+    },
+    "short": {
+      "phonetic": "/ʃɔːrt/",
+      "translation": "短的",
+      "cardId": "core-002"
+    },
+    "some": {
+      "phonetic": "/səm/",
+      "translation": "一些"
+    },
+    "such": {
+      "phonetic": "/səʧ/",
+      "translation": "这样的"
+    },
+    "taste": {
+      "phonetic": "/teɪst/",
+      "translation": "品尝"
+    },
+    "tell": {
+      "phonetic": "/tɛl/",
+      "translation": "告诉"
+    },
+    "temple": {
+      "phonetic": "/ˈtɛmpəl/",
+      "translation": "寺庙"
+    },
+    "the": {
+      "phonetic": "/ðə/",
+      "translation": "这个；那个"
+    },
+    "third": {
+      "phonetic": "/θɜːrd/",
+      "translation": "第三",
+      "cardId": "core-004"
+    },
+    "time": {
+      "phonetic": "/taɪm/",
+      "translation": "时间"
+    },
+    "to": {
+      "phonetic": "/tuː/",
+      "translation": "到；向"
+    },
+    "train": {
+      "phonetic": "/treɪn/",
+      "translation": "火车"
+    },
+    "trip": {
+      "phonetic": "/trɪp/",
+      "translation": "旅行"
+    },
+    "view": {
+      "phonetic": "/vjuː/",
+      "translation": "景色",
+      "cardId": "core-008"
+    },
+    "visit": {
+      "phonetic": "/ˈvɪzɪt/",
+      "translation": "访问"
+    },
+    "visiting": {
+      "phonetic": "/ˈvɪzɪtɪŋ/",
+      "translation": "来访"
+    },
+    "week": {
+      "phonetic": "/wik/",
+      "translation": "星期"
+    },
+    "will": {
+      "phonetic": "/wɪl/",
+      "translation": "将要"
+    },
+    "would": {
+      "phonetic": "/wʊd/",
+      "translation": "会"
+    },
+    "write": {
+      "phonetic": "/raɪt/",
+      "translation": "写",
+      "cardId": "core-001"
+    },
+    "writing": {
+      "phonetic": "/ˈraɪtɪŋ/",
+      "translation": "写作"
+    },
+    "you": {
+      "phonetic": "/juː/",
+      "translation": "你；你们"
+    },
+    "your": {
+      "phonetic": "/jʊr/",
+      "translation": "你的；你们的"
+    },
+    "yu": {
+      "phonetic": "/ju/",
+      "translation": "于"
+    }
+  },
+  "coreCards": [
+    {
+      "id": "core-001",
+      "word": "write",
+      "speak": "write",
+      "phonetic": "/raɪt/",
+      "meaning": "写",
+      "memory": "write → 写",
+      "match": "write",
+      "example": "Dear Li Fei, 亲爱的李飞：",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-002",
+      "word": "short",
+      "speak": "short",
+      "phonetic": "/ʃɔːrt/",
+      "meaning": "短的",
+      "memory": "short → 短的",
+      "match": "short",
+      "example": "I'm writing to tell you about my short holiday next week. 我写信告诉你我下周短假期的安排。",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-003",
+      "word": "decide",
+      "speak": "decide",
+      "phonetic": "/dɪˈsaɪd/",
+      "meaning": "决定",
+      "memory": "decide → 决定",
+      "match": "decide",
+      "example": "Dear Li Fei, 亲爱的李飞：",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-004",
+      "word": "third",
+      "speak": "third",
+      "phonetic": "/θɜːrd/",
+      "meaning": "第三",
+      "memory": "third → 第三",
+      "match": "third",
+      "example": "I have decided to visit Shanghai for a third time. 我已经决定第三次去上海游玩。",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-005",
+      "word": "peace",
+      "speak": "peace",
+      "phonetic": "/piːs/",
+      "meaning": "和平",
+      "memory": "peace → 和平",
+      "match": "peace",
+      "example": "I have booked a room in the Peace Hotel. 我已经在和平饭店订了一个房间。",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-006",
+      "word": "hotel",
+      "speak": "hotel",
+      "phonetic": "/hoʊˈtel/",
+      "meaning": "旅馆",
+      "memory": "hotel → 旅馆",
+      "match": "hotel",
+      "example": "I have booked a room in the Peace Hotel. 我已经在和平饭店订了一个房间。",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-007",
+      "word": "Bund",
+      "speak": "Bund",
+      "phonetic": "/bʌnd/",
+      "meaning": "外滩",
+      "memory": "Bund → 外滩",
+      "match": "Bund",
+      "example": "I've heard it is on the Bund and has a good view of the famous Huangpu River. 我听说它在外滩，并且能很好地看到著名的黄浦江。",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-008",
+      "word": "view",
+      "speak": "view",
+      "phonetic": "/vjuː/",
+      "meaning": "景色",
+      "memory": "view → 景色",
+      "match": "view",
+      "example": "I've heard it is on the Bund and has a good view of the famous Huangpu River. 我听说它在外滩，并且能很好地看到著名的黄浦江。",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-009",
+      "word": "famous",
+      "speak": "famous",
+      "phonetic": "/ˈfeɪməs/",
+      "meaning": "著名的",
+      "memory": "famous → 著名的",
+      "match": "famous",
+      "example": "I've heard it is on the Bund and has a good view of the famous Huangpu River. 我听说它在外滩，并且能很好地看到著名的黄浦江。",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-010",
+      "word": "river",
+      "speak": "river",
+      "phonetic": "/ˈrɪvər/",
+      "meaning": "河",
+      "memory": "river → 河",
+      "match": "river",
+      "example": "I've heard it is on the Bund and has a good view of the famous Huangpu River. 我听说它在外滩，并且能很好地看到著名的黄浦江。",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-011",
+      "word": "leave",
+      "speak": "leave",
+      "phonetic": "/liːv/",
+      "meaning": "离开",
+      "memory": "leave → 离开",
+      "match": "leave",
+      "example": "I will arrive in Shanghai by train on the night of December 28 and leave early on December 30. 我将在 12 月 28 日晚上乘火车到达上海，并在 12 月 30 日一早离开。",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-012",
+      "word": "noodle",
+      "speak": "noodle",
+      "phonetic": "/ˈnuːdl/",
+      "meaning": "面条",
+      "memory": "noodle → 面条",
+      "match": "noodle",
+      "example": "Dear Li Fei, 亲爱的李飞：",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-013",
+      "word": "advice",
+      "speak": "advice",
+      "phonetic": "/ədˈvaɪs/",
+      "meaning": "建议",
+      "memory": "advice → 建议",
+      "match": "advice",
+      "example": "Could you give me some advice for visiting Shanghai? 你能给我一些游览上海的建议吗？",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-014",
+      "word": "plan",
+      "speak": "plan",
+      "phonetic": "/plæn/",
+      "meaning": "计划",
+      "memory": "plan → 计划",
+      "match": "plan",
+      "example": "I would be pleased if you could make a trip plan for me. 如果你能为我制定一个旅行计划，我会很高兴。",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-015",
+      "word": "reply",
+      "speak": "reply",
+      "phonetic": "/rɪˈplaɪ/",
+      "meaning": "答复",
+      "memory": "reply → 答复",
+      "match": "reply",
+      "example": "I'm looking forward to your reply. 我期待你的回复。",
+      "note": "先听发音，再跟着句子读一遍。"
+    }
+  ],
+  "coreWords": [
+    {
+      "word": "write",
+      "ipa": "/raɪt/",
+      "meaning": "写"
+    },
+    {
+      "word": "short",
+      "ipa": "/ʃɔːrt/",
+      "meaning": "短的"
+    },
+    {
+      "word": "decide",
+      "ipa": "/dɪˈsaɪd/",
+      "meaning": "决定"
+    },
+    {
+      "word": "third",
+      "ipa": "/θɜːrd/",
+      "meaning": "第三"
+    },
+    {
+      "word": "peace",
+      "ipa": "/piːs/",
+      "meaning": "和平"
+    },
+    {
+      "word": "hotel",
+      "ipa": "/hoʊˈtel/",
+      "meaning": "旅馆"
+    },
+    {
+      "word": "Bund",
+      "ipa": "/bʌnd/",
+      "meaning": "外滩"
+    },
+    {
+      "word": "view",
+      "ipa": "/vjuː/",
+      "meaning": "景色"
+    },
+    {
+      "word": "famous",
+      "ipa": "/ˈfeɪməs/",
+      "meaning": "著名的"
+    },
+    {
+      "word": "river",
+      "ipa": "/ˈrɪvər/",
+      "meaning": "河"
+    },
+    {
+      "word": "leave",
+      "ipa": "/liːv/",
+      "meaning": "离开"
+    },
+    {
+      "word": "noodle",
+      "ipa": "/ˈnuːdl/",
+      "meaning": "面条"
+    },
+    {
+      "word": "advice",
+      "ipa": "/ədˈvaɪs/",
+      "meaning": "建议"
+    },
+    {
+      "word": "plan",
+      "ipa": "/plæn/",
+      "meaning": "计划"
+    },
+    {
+      "word": "reply",
+      "ipa": "/rɪˈplaɪ/",
+      "meaning": "答复"
+    }
+  ]
+}

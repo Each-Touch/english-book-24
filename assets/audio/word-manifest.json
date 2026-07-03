@@ -1,0 +1,1006 @@
+{
+  "voice": "adult male | teacher clear",
+  "reference": "12-adult-male-teacher-clear.wav",
+  "cfg_value": 1.35,
+  "inference_timesteps": 12,
+  "normalize": false,
+  "method": "independent single-item VoxCPM generation; not extracted from sentence audio",
+  "words": {
+    "a": {
+      "text": "a",
+      "kind": "word",
+      "tokens": [
+        "a"
+      ],
+      "file": "words/a.mp3",
+      "verified_asr": "ah",
+      "verified_mp3_asr": "Ah",
+      "generation_prompt": "uh.",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "about": {
+      "text": "about",
+      "kind": "word",
+      "tokens": [
+        "about"
+      ],
+      "file": "words/about.mp3"
+    },
+    "advice": {
+      "text": "advice",
+      "kind": "word",
+      "tokens": [
+        "advice"
+      ],
+      "file": "words/advice.mp3"
+    },
+    "and": {
+      "text": "and",
+      "kind": "word",
+      "tokens": [
+        "and"
+      ],
+      "file": "words/and.mp3",
+      "verified_asr": "And",
+      "verified_mp3_asr": "And",
+      "generation_prompt": "and.",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "are": {
+      "text": "are",
+      "kind": "word",
+      "tokens": [
+        "are"
+      ],
+      "file": "words/are.mp3",
+      "verified_asr": "R",
+      "verified_mp3_asr": "R",
+      "generation_prompt": "Are.",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "around": {
+      "text": "around",
+      "kind": "word",
+      "tokens": [
+        "around"
+      ],
+      "file": "words/around.mp3",
+      "verified_asr": "around",
+      "verified_mp3_asr": "around",
+      "generation_prompt": "Around.",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "arrive": {
+      "text": "arrive",
+      "kind": "word",
+      "tokens": [
+        "arrive"
+      ],
+      "file": "words/arrive.mp3"
+    },
+    "as": {
+      "text": "as",
+      "kind": "word",
+      "tokens": [
+        "as"
+      ],
+      "file": "words/as.mp3"
+    },
+    "be": {
+      "text": "be",
+      "kind": "word",
+      "tokens": [
+        "be"
+      ],
+      "file": "words/be.wav",
+      "verified_asr": "B.",
+      "verified_mp3_asr": "B.",
+      "generation_prompt": "Be.",
+      "method": "independent VoxCPM word generation, delivered as WAV, ASR verified homophone"
+    },
+    "booked": {
+      "text": "booked",
+      "kind": "word",
+      "tokens": [
+        "booked"
+      ],
+      "file": "words/booked.mp3",
+      "verified_asr": "booked.",
+      "verified_mp3_asr": "booked.",
+      "generation_prompt": "“booked.”",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "bund": {
+      "text": "Bund",
+      "kind": "word",
+      "tokens": [
+        "bund"
+      ],
+      "file": "words/bund.wav",
+      "verified_asr": "Bond",
+      "verified_mp3_asr": "Bond",
+      "generation_prompt": "Bund...",
+      "method": "independent VoxCPM word generation, delivered as WAV, ASR verified place-name approximation"
+    },
+    "by": {
+      "text": "by",
+      "kind": "word",
+      "tokens": [
+        "by"
+      ],
+      "file": "words/by.mp3"
+    },
+    "city": {
+      "text": "city",
+      "kind": "word",
+      "tokens": [
+        "city"
+      ],
+      "file": "words/city.mp3"
+    },
+    "could": {
+      "text": "could",
+      "kind": "word",
+      "tokens": [
+        "could"
+      ],
+      "file": "words/could.mp3",
+      "verified_asr": "...could.",
+      "verified_mp3_asr": "could",
+      "generation_prompt": "could...",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "day": {
+      "text": "day",
+      "kind": "word",
+      "tokens": [
+        "day"
+      ],
+      "file": "words/day.mp3"
+    },
+    "dear": {
+      "text": "dear",
+      "kind": "word",
+      "tokens": [
+        "dear"
+      ],
+      "file": "words/dear.mp3",
+      "verified_asr": "dear",
+      "verified_mp3_asr": "dear",
+      "generation_prompt": "dear.",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "december": {
+      "text": "december",
+      "kind": "word",
+      "tokens": [
+        "december"
+      ],
+      "file": "words/december.mp3"
+    },
+    "decide": {
+      "text": "decide",
+      "kind": "word",
+      "tokens": [
+        "decide"
+      ],
+      "file": "words/decide.mp3"
+    },
+    "decided": {
+      "text": "decided",
+      "kind": "word",
+      "tokens": [
+        "decided"
+      ],
+      "file": "words/decided.mp3"
+    },
+    "early": {
+      "text": "early",
+      "kind": "word",
+      "tokens": [
+        "early"
+      ],
+      "file": "words/early.mp3"
+    },
+    "famous": {
+      "text": "famous",
+      "kind": "word",
+      "tokens": [
+        "famous"
+      ],
+      "file": "words/famous.mp3"
+    },
+    "fei": {
+      "text": "fei",
+      "kind": "word",
+      "tokens": [
+        "fei"
+      ],
+      "file": "words/fei.wav",
+      "verified_asr": "Faye.",
+      "verified_mp3_asr": "Faye.",
+      "generation_prompt": "Fei.",
+      "method": "independent VoxCPM word generation, delivered as WAV, ASR verified name approximation"
+    },
+    "for": {
+      "text": "for",
+      "kind": "word",
+      "tokens": [
+        "for"
+      ],
+      "file": "words/for.mp3"
+    },
+    "forward": {
+      "text": "forward",
+      "kind": "word",
+      "tokens": [
+        "forward"
+      ],
+      "file": "words/forward.mp3"
+    },
+    "garden": {
+      "text": "garden",
+      "kind": "word",
+      "tokens": [
+        "garden"
+      ],
+      "file": "words/garden.mp3"
+    },
+    "give": {
+      "text": "give",
+      "kind": "word",
+      "tokens": [
+        "give"
+      ],
+      "file": "words/give.mp3"
+    },
+    "god": {
+      "text": "god",
+      "kind": "word",
+      "tokens": [
+        "god"
+      ],
+      "file": "words/god.mp3"
+    },
+    "good": {
+      "text": "good",
+      "kind": "word",
+      "tokens": [
+        "good"
+      ],
+      "file": "words/good.mp3"
+    },
+    "has": {
+      "text": "has",
+      "kind": "word",
+      "tokens": [
+        "has"
+      ],
+      "file": "words/has.mp3"
+    },
+    "have": {
+      "text": "have",
+      "kind": "word",
+      "tokens": [
+        "have"
+      ],
+      "file": "words/have.mp3"
+    },
+    "heard": {
+      "text": "heard",
+      "kind": "word",
+      "tokens": [
+        "heard"
+      ],
+      "file": "words/heard.wav",
+      "verified_asr": "heard.",
+      "verified_mp3_asr": "heard.",
+      "generation_prompt": "Heard.",
+      "method": "independent VoxCPM word generation, delivered as WAV, ASR verified"
+    },
+    "hello": {
+      "text": "hello",
+      "kind": "word",
+      "tokens": [
+        "hello"
+      ],
+      "file": "words/hello.mp3"
+    },
+    "holiday": {
+      "text": "holiday",
+      "kind": "word",
+      "tokens": [
+        "holiday"
+      ],
+      "file": "words/holiday.mp3"
+    },
+    "hotel": {
+      "text": "hotel",
+      "kind": "word",
+      "tokens": [
+        "hotel"
+      ],
+      "file": "words/hotel.mp3"
+    },
+    "how": {
+      "text": "how",
+      "kind": "word",
+      "tokens": [
+        "how"
+      ],
+      "file": "words/how.mp3",
+      "verified_asr": "How?",
+      "verified_mp3_asr": "How?",
+      "generation_prompt": "how.",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "huangpu": {
+      "text": "huangpu",
+      "kind": "word",
+      "tokens": [
+        "huangpu"
+      ],
+      "file": "words/huangpu.mp3",
+      "verified_asr": "Huang Pu.",
+      "verified_mp3_asr": "Huang Pu.",
+      "generation_prompt": "huangpu",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "i": {
+      "text": "i",
+      "kind": "word",
+      "tokens": [
+        "i"
+      ],
+      "file": "words/i.mp3"
+    },
+    "if": {
+      "text": "if",
+      "kind": "word",
+      "tokens": [
+        "if"
+      ],
+      "file": "words/if.mp3"
+    },
+    "ill": {
+      "text": "i'll",
+      "kind": "word",
+      "tokens": [
+        "ill"
+      ],
+      "file": "words/ill.mp3",
+      "verified_asr": "I'll",
+      "verified_mp3_asr": "I'll",
+      "generation_prompt": "i'll!",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "im": {
+      "text": "i'm",
+      "kind": "word",
+      "tokens": [
+        "im"
+      ],
+      "file": "words/im.mp3"
+    },
+    "in": {
+      "text": "in",
+      "kind": "word",
+      "tokens": [
+        "in"
+      ],
+      "file": "words/in.mp3",
+      "verified_asr": "in.",
+      "verified_mp3_asr": "in.",
+      "generation_prompt": "In.",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "is": {
+      "text": "is",
+      "kind": "word",
+      "tokens": [
+        "is"
+      ],
+      "file": "words/is.mp3"
+    },
+    "it": {
+      "text": "it",
+      "kind": "word",
+      "tokens": [
+        "it"
+      ],
+      "file": "words/it.mp3",
+      "verified_asr": "It.",
+      "verified_mp3_asr": "It.",
+      "generation_prompt": "it",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "ive": {
+      "text": "i've",
+      "kind": "word",
+      "tokens": [
+        "ive"
+      ],
+      "file": "words/ive.mp3",
+      "verified_asr": "I've",
+      "verified_mp3_asr": "I've",
+      "generation_prompt": "i've.",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "leave": {
+      "text": "leave",
+      "kind": "word",
+      "tokens": [
+        "leave"
+      ],
+      "file": "words/leave.mp3"
+    },
+    "li": {
+      "text": "li",
+      "kind": "word",
+      "tokens": [
+        "li"
+      ],
+      "file": "words/li.wav",
+      "verified_asr": "Lee",
+      "verified_mp3_asr": "Lee",
+      "generation_prompt": "Li.",
+      "method": "independent VoxCPM word generation, delivered as WAV, ASR verified name approximation"
+    },
+    "like": {
+      "text": "like",
+      "kind": "word",
+      "tokens": [
+        "like"
+      ],
+      "file": "words/like.mp3",
+      "verified_asr": "like.",
+      "verified_mp3_asr": "like.",
+      "generation_prompt": "Like.",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "look": {
+      "text": "look",
+      "kind": "word",
+      "tokens": [
+        "look"
+      ],
+      "file": "words/look.mp3"
+    },
+    "looking": {
+      "text": "looking",
+      "kind": "word",
+      "tokens": [
+        "looking"
+      ],
+      "file": "words/looking.mp3"
+    },
+    "lu": {
+      "text": "lu",
+      "kind": "word",
+      "tokens": [
+        "lu"
+      ],
+      "file": "words/lu.mp3",
+      "verified_asr": "Lou.",
+      "verified_mp3_asr": "Lou",
+      "generation_prompt": "Lu.",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "make": {
+      "text": "make",
+      "kind": "word",
+      "tokens": [
+        "make"
+      ],
+      "file": "words/make.mp3",
+      "verified_asr": "MAKE-",
+      "verified_mp3_asr": "Make",
+      "generation_prompt": "Make.",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "maybe": {
+      "text": "maybe",
+      "kind": "word",
+      "tokens": [
+        "maybe"
+      ],
+      "file": "words/maybe.mp3"
+    },
+    "me": {
+      "text": "me",
+      "kind": "word",
+      "tokens": [
+        "me"
+      ],
+      "file": "words/me.mp3",
+      "verified_asr": "me",
+      "verified_mp3_asr": "me",
+      "generation_prompt": "Me.",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "mei": {
+      "text": "mei",
+      "kind": "word",
+      "tokens": [
+        "mei"
+      ],
+      "file": "words/mei.wav",
+      "verified_asr": "May.",
+      "verified_mp3_asr": "May.",
+      "generation_prompt": "mei...",
+      "method": "independent VoxCPM word generation, delivered as WAV, ASR verified name approximation"
+    },
+    "most": {
+      "text": "most",
+      "kind": "word",
+      "tokens": [
+        "most"
+      ],
+      "file": "words/most.mp3"
+    },
+    "my": {
+      "text": "my",
+      "kind": "word",
+      "tokens": [
+        "my"
+      ],
+      "file": "words/my.mp3",
+      "verified_asr": "my",
+      "verified_mp3_asr": "my",
+      "generation_prompt": "My.",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "nanjing": {
+      "text": "nanjing",
+      "kind": "word",
+      "tokens": [
+        "nanjing"
+      ],
+      "file": "words/nanjing.mp3"
+    },
+    "next": {
+      "text": "next",
+      "kind": "word",
+      "tokens": [
+        "next"
+      ],
+      "file": "words/next.mp3"
+    },
+    "night": {
+      "text": "night",
+      "kind": "word",
+      "tokens": [
+        "night"
+      ],
+      "file": "words/night.mp3"
+    },
+    "noodle": {
+      "text": "noodle",
+      "kind": "word",
+      "tokens": [
+        "noodle"
+      ],
+      "file": "words/noodle.mp3"
+    },
+    "noodles": {
+      "text": "noodles",
+      "kind": "word",
+      "tokens": [
+        "noodles"
+      ],
+      "file": "words/noodles.mp3",
+      "verified_asr": "noodles",
+      "verified_mp3_asr": "noodles",
+      "generation_prompt": "noodles...",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "of": {
+      "text": "of",
+      "kind": "word",
+      "tokens": [
+        "of"
+      ],
+      "file": "words/of.mp3",
+      "verified_asr": "of.",
+      "verified_mp3_asr": "of.",
+      "generation_prompt": "of.",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "on": {
+      "text": "on",
+      "kind": "word",
+      "tokens": [
+        "on"
+      ],
+      "file": "words/on.mp3",
+      "verified_asr": "on",
+      "verified_mp3_asr": "on",
+      "generation_prompt": "on...",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "one": {
+      "text": "one",
+      "kind": "word",
+      "tokens": [
+        "one"
+      ],
+      "file": "words/one.mp3"
+    },
+    "only": {
+      "text": "only",
+      "kind": "word",
+      "tokens": [
+        "only"
+      ],
+      "file": "words/only.mp3"
+    },
+    "peace": {
+      "text": "peace",
+      "kind": "word",
+      "tokens": [
+        "peace"
+      ],
+      "file": "words/peace.mp3"
+    },
+    "places": {
+      "text": "places",
+      "kind": "word",
+      "tokens": [
+        "places"
+      ],
+      "file": "words/places.mp3"
+    },
+    "plain": {
+      "text": "plain",
+      "kind": "word",
+      "tokens": [
+        "plain"
+      ],
+      "file": "words/plain.mp3",
+      "verified_asr": "plane.",
+      "verified_mp3_asr": "plane.",
+      "generation_prompt": "Plain.",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "plan": {
+      "text": "plan",
+      "kind": "word",
+      "tokens": [
+        "plan"
+      ],
+      "file": "words/plan.mp3"
+    },
+    "please": {
+      "text": "please",
+      "kind": "word",
+      "tokens": [
+        "please"
+      ],
+      "file": "words/please.mp3"
+    },
+    "pleased": {
+      "text": "pleased",
+      "kind": "word",
+      "tokens": [
+        "pleased"
+      ],
+      "file": "words/pleased.mp3",
+      "verified_asr": "Pleased",
+      "verified_mp3_asr": "Pleased.",
+      "generation_prompt": "pleased...",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "reply": {
+      "text": "reply",
+      "kind": "word",
+      "tokens": [
+        "reply"
+      ],
+      "file": "words/reply.mp3"
+    },
+    "river": {
+      "text": "river",
+      "kind": "word",
+      "tokens": [
+        "river"
+      ],
+      "file": "words/river.mp3"
+    },
+    "road": {
+      "text": "road",
+      "kind": "word",
+      "tokens": [
+        "road"
+      ],
+      "file": "words/road.mp3"
+    },
+    "room": {
+      "text": "room",
+      "kind": "word",
+      "tokens": [
+        "room"
+      ],
+      "file": "words/room.mp3",
+      "verified_asr": "room",
+      "verified_mp3_asr": "room.",
+      "generation_prompt": "Room.",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "sandy": {
+      "text": "sandy",
+      "kind": "word",
+      "tokens": [
+        "sandy"
+      ],
+      "file": "words/sandy.mp3",
+      "verified_asr": "Sandy.",
+      "verified_mp3_asr": "Sandy.",
+      "generation_prompt": "sandy.",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "say": {
+      "text": "say",
+      "kind": "word",
+      "tokens": [
+        "say"
+      ],
+      "file": "words/say.mp3"
+    },
+    "shanghai": {
+      "text": "shanghai",
+      "kind": "word",
+      "tokens": [
+        "shanghai"
+      ],
+      "file": "words/shanghai.mp3"
+    },
+    "short": {
+      "text": "short",
+      "kind": "word",
+      "tokens": [
+        "short"
+      ],
+      "file": "words/short.mp3"
+    },
+    "some": {
+      "text": "some",
+      "kind": "word",
+      "tokens": [
+        "some"
+      ],
+      "file": "words/some.mp3",
+      "verified_asr": "some",
+      "verified_mp3_asr": "some",
+      "generation_prompt": "some...",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "such": {
+      "text": "such",
+      "kind": "word",
+      "tokens": [
+        "such"
+      ],
+      "file": "words/such.mp3",
+      "verified_asr": "Such.",
+      "verified_mp3_asr": "Such.",
+      "generation_prompt": "such.",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "taste": {
+      "text": "taste",
+      "kind": "word",
+      "tokens": [
+        "taste"
+      ],
+      "file": "words/taste.mp3",
+      "verified_asr": "taste",
+      "verified_mp3_asr": "taste",
+      "generation_prompt": "Taste.",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "tell": {
+      "text": "tell",
+      "kind": "word",
+      "tokens": [
+        "tell"
+      ],
+      "file": "words/tell.mp3"
+    },
+    "temple": {
+      "text": "temple",
+      "kind": "word",
+      "tokens": [
+        "temple"
+      ],
+      "file": "words/temple.mp3",
+      "verified_asr": "Temple",
+      "verified_mp3_asr": "Temple.",
+      "generation_prompt": "Temple.",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "the": {
+      "text": "the",
+      "kind": "word",
+      "tokens": [
+        "the"
+      ],
+      "file": "words/the.mp3",
+      "verified_asr": "The.",
+      "verified_mp3_asr": "the.",
+      "generation_prompt": "thee.",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "third": {
+      "text": "third",
+      "kind": "word",
+      "tokens": [
+        "third"
+      ],
+      "file": "words/third.mp3",
+      "verified_asr": "Third.",
+      "verified_mp3_asr": "Third.",
+      "generation_prompt": "third.",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "time": {
+      "text": "time",
+      "kind": "word",
+      "tokens": [
+        "time"
+      ],
+      "file": "words/time.mp3",
+      "verified_asr": "time",
+      "verified_mp3_asr": "time",
+      "generation_prompt": "“time.”",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "to": {
+      "text": "to",
+      "kind": "word",
+      "tokens": [
+        "to"
+      ],
+      "file": "words/to.mp3",
+      "verified_asr": "too.",
+      "verified_mp3_asr": "too.",
+      "generation_prompt": "two.",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "train": {
+      "text": "train",
+      "kind": "word",
+      "tokens": [
+        "train"
+      ],
+      "file": "words/train.mp3",
+      "verified_asr": "train.",
+      "verified_mp3_asr": "train.",
+      "generation_prompt": "“train.”",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "trip": {
+      "text": "trip",
+      "kind": "word",
+      "tokens": [
+        "trip"
+      ],
+      "file": "words/trip.mp3"
+    },
+    "view": {
+      "text": "view",
+      "kind": "word",
+      "tokens": [
+        "view"
+      ],
+      "file": "words/view.mp3",
+      "verified_asr": "view.",
+      "verified_mp3_asr": "view.",
+      "generation_prompt": "View.",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "visit": {
+      "text": "visit",
+      "kind": "word",
+      "tokens": [
+        "visit"
+      ],
+      "file": "words/visit.mp3"
+    },
+    "visiting": {
+      "text": "visiting",
+      "kind": "word",
+      "tokens": [
+        "visiting"
+      ],
+      "file": "words/visiting.mp3"
+    },
+    "week": {
+      "text": "week",
+      "kind": "word",
+      "tokens": [
+        "week"
+      ],
+      "file": "words/week.mp3",
+      "verified_asr": "week.",
+      "verified_mp3_asr": "week.",
+      "generation_prompt": "week.",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "will": {
+      "text": "will",
+      "kind": "word",
+      "tokens": [
+        "will"
+      ],
+      "file": "words/will.mp3"
+    },
+    "would": {
+      "text": "would",
+      "kind": "word",
+      "tokens": [
+        "would"
+      ],
+      "file": "words/would.mp3",
+      "verified_asr": "Wood.",
+      "verified_mp3_asr": "Wood.",
+      "generation_prompt": "Would.",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "write": {
+      "text": "write",
+      "kind": "word",
+      "tokens": [
+        "write"
+      ],
+      "file": "words/write.mp3",
+      "verified_asr": "Right.",
+      "verified_mp3_asr": "Right.",
+      "generation_prompt": "Write.",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "writing": {
+      "text": "writing",
+      "kind": "word",
+      "tokens": [
+        "writing"
+      ],
+      "file": "words/writing.mp3"
+    },
+    "you": {
+      "text": "you",
+      "kind": "word",
+      "tokens": [
+        "you"
+      ],
+      "file": "words/you.mp3",
+      "verified_asr": "you",
+      "verified_mp3_asr": "You",
+      "generation_prompt": "you...",
+      "method": "independent VoxCPM word generation, ASR verified"
+    },
+    "your": {
+      "text": "your",
+      "kind": "word",
+      "tokens": [
+        "your"
+      ],
+      "file": "words/your.wav",
+      "verified_asr": "You're",
+      "verified_mp3_asr": "You're",
+      "generation_prompt": "your...",
+      "method": "independent VoxCPM word generation, delivered as WAV, ASR verified homophone"
+    },
+    "yu": {
+      "text": "yu",
+      "kind": "word",
+      "tokens": [
+        "yu"
+      ],
+      "file": "words/yu.wav",
+      "verified_asr": "you.",
+      "verified_mp3_asr": "you.",
+      "generation_prompt": "Yu.",
+      "method": "independent VoxCPM word generation, delivered as WAV, ASR verified name approximation"
+    }
+  }
+}

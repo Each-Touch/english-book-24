@@ -1,0 +1,89 @@
+{
+  "voice": "adult male | teacher clear",
+  "reference": "12-adult-male-teacher-clear.wav",
+  "cfg_value": 1.35,
+  "inference_timesteps": 12,
+  "normalize": false,
+  "pages": [
+    {
+      "page": 0,
+      "visible": "A Short Holiday in Shanghai",
+      "speech": "A Short Holiday in Shanghai"
+    },
+    {
+      "page": 1,
+      "visible": "Dear Li Fei,",
+      "speech": "Dear Li Fei,"
+    },
+    {
+      "page": 2,
+      "visible": "How are you?",
+      "speech": "How are you?"
+    },
+    {
+      "page": 3,
+      "visible": "I'm writing to tell you about my short holiday next week.",
+      "speech": "I'm writing to tell you about my short holiday next week."
+    },
+    {
+      "page": 4,
+      "visible": "I have decided to visit Shanghai for a third time.",
+      "speech": "I have decided to visit Shanghai for a third time."
+    },
+    {
+      "page": 5,
+      "visible": "I have booked a room in the Peace Hotel.",
+      "speech": "I have booked a room in the Peace Hotel."
+    },
+    {
+      "page": 6,
+      "visible": "I've heard it is on the Bund and has a good view of the famous Huangpu River.",
+      "speech": "I've heard it is on the Bund and has a good view of the famous Huangpu River."
+    },
+    {
+      "page": 7,
+      "visible": "I will arrive in Shanghai by train on the night of December 28 and leave early on December 30.",
+      "speech": "I will arrive in Shanghai by train on the night of December 28 and leave early on December 30."
+    },
+    {
+      "page": 8,
+      "visible": "I would like to visit some of the most famous places, such as Nanjing Road, Yu Garden and City God Temple.",
+      "speech": "I would like to visit some of the most famous places, such as Nanjing Road, Yu Garden and City God Temple."
+    },
+    {
+      "page": 9,
+      "visible": "Maybe I'll have a taste of Plain Noodles.",
+      "speech": "Maybe I'll have a taste of Plain Noodles."
+    },
+    {
+      "page": 10,
+      "visible": "Could you give me some advice for visiting Shanghai?",
+      "speech": "Could you give me some advice for visiting Shanghai?"
+    },
+    {
+      "page": 11,
+      "visible": "I will have only one day to look around Shanghai.",
+      "speech": "I will have only one day to look around Shanghai."
+    },
+    {
+      "page": 12,
+      "visible": "I would be pleased if you could make a trip plan for me.",
+      "speech": "I would be pleased if you could make a trip plan for me."
+    },
+    {
+      "page": 13,
+      "visible": "Please say hello to Lu Mei.",
+      "speech": "Please say hello to Lu Mei."
+    },
+    {
+      "page": 14,
+      "visible": "I'm looking forward to your reply.",
+      "speech": "I'm looking forward to your reply."
+    },
+    {
+      "page": 15,
+      "visible": "Sandy",
+      "speech": "Sandy"
+    }
+  ]
+}
